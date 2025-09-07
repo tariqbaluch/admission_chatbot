@@ -1,0 +1,2882 @@
+{
+  "Quaid-i-Azam University": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "65,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "65,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "65,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "65,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "65,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "76,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "76,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "76,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "76,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "76,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "84,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "84,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "84,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "84,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "84,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "88,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "88,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "95,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "95,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "65,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Merit (HSSC) + Entry Test"
+      }
+    }
+  },
+  "University of the Punjab": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "40,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "40,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "40,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "40,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "40,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "60,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "60,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "70,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "70,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "40,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      }
+    }
+  },
+  "NUST": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "142,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "142,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "142,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "142,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "142,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "157,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "157,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "157,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "157,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "157,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "165,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "165,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "NUST Entry Test (NET)"
+      }
+    }
+  },
+  "LUMS": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "247,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "247,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "247,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "247,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "247,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "273,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "273,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "273,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "273,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "273,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "286,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "286,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "300,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "300,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "SAT/ACT or LUMS Test + Interview"
+      }
+    }
+  },
+  "COMSATS Islamabad": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "112,750 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "112,750 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "NTS Test + HSSC marks"
+      }
+    }
+  },
+  "FAST-NU": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "140,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "140,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "140,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "140,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "140,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "152,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "152,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "152,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "152,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "152,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "168,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "168,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "168,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "168,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "168,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "176,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "176,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "140,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "FAST Entry Test"
+      }
+    }
+  },
+  "GIKI": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "228,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "228,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "228,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "228,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "228,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "252,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "252,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "252,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "252,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "252,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "264,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "264,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "260,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "260,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "GIKI Entry Test"
+      }
+    }
+  },
+  "University of Karachi": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "52,250 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "57,750 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "60,500 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "60,500 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "65,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "65,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      }
+    }
+  },
+  "University of Peshawar": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "35,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "35,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "35,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "35,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "35,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "42,750 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "42,750 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "42,750 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "42,750 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "42,750 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "47,250 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "47,250 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "47,250 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "47,250 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "47,250 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "49,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "49,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "55,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "55,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "35,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      }
+    }
+  },
+  "University of Lahore": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "97,375 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "107,625 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "112,750 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "112,750 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "120,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "85,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "Entry Test"
+      }
+    }
+  },
+  "Air University": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "121,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "121,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "130,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "130,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Entry Test"
+      }
+    }
+  },
+  "IBA Karachi": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "160,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "160,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "160,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "160,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "160,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "180,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "180,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "180,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "180,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "180,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "209,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "209,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "220,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "160,000 PKR",
+        "deadline": "15 July 2025",
+        "admission_process": "IBA Entry Test + Interview"
+      }
+    }
+  },
+  "University of Agriculture Faisalabad": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "38,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "38,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "38,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "38,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "38,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "42,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "42,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "42,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "42,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "42,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "44,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "44,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "50,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "50,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "25 July 2025",
+        "admission_process": "Merit (HSSC), No entry test"
+      }
+    }
+  },
+  "UET Lahore": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "70,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "70,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "70,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "70,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "70,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "80,750 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "80,750 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "80,750 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "80,750 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "80,750 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "89,250 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "89,250 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "89,250 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "89,250 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "89,250 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "93,500 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "93,500 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "100,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "100,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "70,000 PKR",
+        "deadline": "30 July 2025",
+        "admission_process": "ECAT Entry Test"
+      }
+    }
+  },
+  "Dow University of Health Sciences": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "199,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "220,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "Merit (HSSC) + Departmental Test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "220,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "Merit (HSSC) + Departmental Test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "220,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "Merit (HSSC) + Departmental Test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "220,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "Merit (HSSC) + Departmental Test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "220,500 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "Merit (HSSC) + Departmental Test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "231,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "231,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "240,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "240,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "180,000 PKR",
+        "deadline": "05 August 2025",
+        "admission_process": "MDCAT Entry Test"
+      }
+    }
+  },
+  "University of Sargodha": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "41,250 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "41,250 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "10 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      }
+    }
+  },
+  "Islamia University of Bahawalpur": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "35,625 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "39,375 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "41,250 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "41,250 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "45,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "30,000 PKR",
+        "deadline": "15 August 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      }
+    }
+  },
+  "Bahria University": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "104,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "115,500 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "121,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "121,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "130,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "130,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "90,000 PKR",
+        "deadline": "20 August 2025",
+        "admission_process": "Entry Test"
+      }
+    }
+  },
+  "NED University of Engineering and Technology": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "50,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "50,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "50,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "50,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "50,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "61,750 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "61,750 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "61,750 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "61,750 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "61,750 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "68,250 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "68,250 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "68,250 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "68,250 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "68,250 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "71,500 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "71,500 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "80,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "80,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "50,000 PKR",
+        "deadline": "30 June 2025",
+        "admission_process": "NED Entry Test"
+      }
+    }
+  },
+  "University of Balochistan": {
+    "programs": {
+      "BS Sociology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "25,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Psychology": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "25,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Economics": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "25,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Political Science": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "25,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BEd Education": {
+        "category": "Social Sciences",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "25,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Physics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "30,875 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Chemistry": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "30,875 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mathematics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "30,875 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Statistics": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "30,875 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Geology": {
+        "category": "Natural Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Engineering/Science)",
+        "fee_per_semester": "30,875 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Biotechnology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "34,125 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Zoology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "34,125 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Botany": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "34,125 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Microbiology": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "34,125 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Environmental Sciences": {
+        "category": "Biological Sciences",
+        "eligibility": "Minimum 55% in HSSC (Pre-Medical)",
+        "fee_per_semester": "34,125 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Computer Science": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "35,750 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Software Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (ICS/Pre-Engineering)",
+        "fee_per_semester": "35,750 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Electrical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "40,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BS Mechanical Engineering": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 60% in HSSC (Pre-Engineering)",
+        "fee_per_semester": "40,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      },
+      "BBA": {
+        "category": "Applied/Professional",
+        "eligibility": "Minimum 50% in HSSC (Any stream)",
+        "fee_per_semester": "25,000 PKR",
+        "deadline": "10 July 2025",
+        "admission_process": "Merit (SSC + HSSC), No entry test"
+      }
+    }
+  }
+}
